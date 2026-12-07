@@ -1,0 +1,8 @@
+feature_set,dimensions,val_accuracy,val_macro_f1,val_hate_f1,val_roc_auc,probe_time_s
+1. Bag-of-Words (1-2 grams),15000,0.8784,0.7336,0.4106,0.9118,4.14
+2. Word TF-IDF (1-2 grams),15000,0.8649,0.7251,0.4098,0.9193,2.35
+3. Word + Char TF-IDF,30000,0.8746,0.7371,0.425,0.9192,7.15
+4. Word2Vec (100d Mean),100,0.781,0.6466,0.3021,0.8965,4.6
+5. GloVe Twitter (100d Mean),100,0.7666,0.6274,0.2899,0.884,3.2
+7. Word+Char TF-IDF + All Domain,30013,0.8719,0.7324,0.4255,0.9194,4.55
+8. Word+Char TF-IDF + Selected Domain,30009,0.8722,0.7334,0.4275,0.9192,6.51

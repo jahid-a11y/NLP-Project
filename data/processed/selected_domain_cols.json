@@ -1,0 +1,24 @@
+{
+  "selected": [
+    "feat_vader_neg",
+    "feat_vader_compound_norm",
+    "feat_vader_neu",
+    "feat_char_len",
+    "feat_mention_count",
+    "feat_quest_count",
+    "feat_has_url",
+    "feat_vader_pos",
+    "feat_is_rt"
+  ],
+  "dropped_low_var": [
+    "feat_upper_ratio"
+  ],
+  "dropped_high_corr": [],
+  "dropped_low_mi": [
+    "feat_word_count",
+    "feat_hashtag_count",
+    "feat_excl_count"
+  ],
+  "use_domain_with_tfidf": false,
+  "final_feature_dims": 30000
+}
