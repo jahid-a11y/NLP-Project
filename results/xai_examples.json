@@ -1,0 +1,150 @@
+[
+  {
+    "case": "Case A: True Positive \u2014 Hate Speech (0)",
+    "test_index": 11,
+    "text": "@user happy birthday faggot.",
+    "true_label": "Hate Speech",
+    "pred_label": "Hate Speech",
+    "confidence": 0.7814,
+    "top_lime_features": [
+      {
+        "token": "faggot",
+        "weight": 0.8035
+      },
+      {
+        "token": "happy",
+        "weight": -0.0321
+      },
+      {
+        "token": "birthday",
+        "weight": -0.018
+      },
+      {
+        "token": "user",
+        "weight": 0.0098
+      }
+    ]
+  },
+  {
+    "case": "Case B: True Positive \u2014 Offensive (1)",
+    "test_index": 0,
+    "text": "Turn it up with ma down bitch \ud83d\udc4c",
+    "true_label": "Offensive Language",
+    "pred_label": "Offensive Language",
+    "confidence": 0.9877,
+    "top_lime_features": [
+      {
+        "token": "bitch",
+        "weight": 0.8116
+      },
+      {
+        "token": "with",
+        "weight": 0.0588
+      },
+      {
+        "token": "ma",
+        "weight": 0.0469
+      },
+      {
+        "token": "it",
+        "weight": 0.0399
+      },
+      {
+        "token": "down",
+        "weight": 0.0334
+      },
+      {
+        "token": "Turn",
+        "weight": 0.0307
+      },
+      {
+        "token": "up",
+        "weight": 0.0011
+      }
+    ]
+  },
+  {
+    "case": "Case C: True Positive \u2014 Neither (2)",
+    "test_index": 2,
+    "text": "Dad brought me home a watermelon eegee, but I don't like it so it's going in the trash \ud83d\udeae",
+    "true_label": "Neither",
+    "pred_label": "Neither",
+    "confidence": 0.9908,
+    "top_lime_features": [
+      {
+        "token": "watermelon",
+        "weight": 0.0335
+      },
+      {
+        "token": "Dad",
+        "weight": 0.016
+      },
+      {
+        "token": "it",
+        "weight": 0.0111
+      },
+      {
+        "token": "brought",
+        "weight": 0.0094
+      },
+      {
+        "token": "the",
+        "weight": 0.0079
+      },
+      {
+        "token": "going",
+        "weight": 0.0067
+      },
+      {
+        "token": "in",
+        "weight": 0.0057
+      },
+      {
+        "token": "a",
+        "weight": -0.0049
+      }
+    ]
+  },
+  {
+    "case": "Case D: Misclassified \u2014 Hate (0) -> Offensive (1)",
+    "test_index": 30,
+    "text": "Chill RT @user If I ever become president Imma ban Henny from America..... For a Day, just to see you negroes panic. \"gotcha bitch\"",
+    "true_label": "Hate Speech",
+    "pred_label": "Offensive Language",
+    "confidence": 0.5565,
+    "top_lime_features": [
+      {
+        "token": "bitch",
+        "weight": 0.574
+      },
+      {
+        "token": "negroes",
+        "weight": -0.1455
+      },
+      {
+        "token": "you",
+        "weight": -0.0775
+      },
+      {
+        "token": "gotcha",
+        "weight": 0.0545
+      },
+      {
+        "token": "America",
+        "weight": -0.0462
+      },
+      {
+        "token": "to",
+        "weight": -0.0356
+      },
+      {
+        "token": "ban",
+        "weight": -0.0317
+      },
+      {
+        "token": "user",
+        "weight": -0.0292
+      }
+    ]
+  }
+]

@@ -1,0 +1,39 @@
+{
+  "winner_model": "Weighted Soft-Voting Ensemble",
+  "correct_count": 3354,
+  "total_test": 3686,
+  "mean_agreement_correct": 0.9191,
+  "mean_agreement_misclassified": 0.7364,
+  "confusion_pairs": [
+    {
+      "label_name": "Offensive Language",
+      "pred_label": "Hate Speech",
+      "error_count": 125
+    },
+    {
+      "label_name": "Hate Speech",
+      "pred_label": "Offensive Language",
+      "error_count": 82
+    },
+    {
+      "label_name": "Offensive Language",
+      "pred_label": "Neither",
+      "error_count": 71
+    },
+    {
+      "label_name": "Neither",
+      "pred_label": "Offensive Language",
+      "error_count": 26
+    },
+    {
+      "label_name": "Neither",
+      "pred_label": "Hate Speech",
+      "error_count": 15
+    },
+    {
+      "label_name": "Hate Speech",
+      "pred_label": "Neither",
+      "error_count": 13
+    }
+  ]
+}
