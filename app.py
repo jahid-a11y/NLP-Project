@@ -298,7 +298,7 @@ with tab3:
 
         if champs_df is not None:
             st.markdown("#### Family Champions (Macro-F1 Comparison)")
-            st.bar_chart(champs_df.set_index("Model")[["Macro_F1", "Hate_F1_Class0", "Accuracy"]], height=300)
+            st.bar_chart(champs_df.set_index("Model")[["Macro_F1", "Hate_F1_Class0", "Accuracy"]], stack=False, height=300)
 
         st.markdown("#### Full Model Leaderboard (`results/master_model_comparison.csv`)")
         st.dataframe(master_df, width="stretch", height=380)
