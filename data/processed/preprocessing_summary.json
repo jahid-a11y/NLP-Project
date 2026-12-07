@@ -1,0 +1,34 @@
+{
+  "raw_rows": 24783,
+  "rows_after_empty_removal": 24783,
+  "rows_after_dedup": 24567,
+  "normalized_duplicates_removed": 216,
+  "conflicting_duplicate_texts_removed": 10,
+  "train_rows": 17196,
+  "val_rows": 3685,
+  "test_rows": 3686,
+  "vocab_raw_train": 28396,
+  "vocab_lemma_train": 14746,
+  "vocab_stem_train": 12630,
+  "w2v_vocab_size": 6879,
+  "class_weights_balanced": {
+    "0": 5.7899,
+    "1": 0.4301,
+    "2": 1.991
+  },
+  "train_class_counts": {
+    "1": 13327,
+    "2": 2879,
+    "0": 990
+  },
+  "val_class_counts": {
+    "2": 617,
+    "1": 2856,
+    "0": 212
+  },
+  "test_class_counts": {
+    "1": 2857,
+    "2": 617,
+    "0": 212
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "total_rows": 24783,
+  "exact_duplicate_raw_tweets": 0,
+  "class_counts": {
+    "0": 1430,
+    "1": 19190,
+    "2": 4163
+  },
+  "class_percentages": {
+    "0": 5.77,
+    "1": 77.43,
+    "2": 16.8
+  },
+  "unanimous_agreement_pct": 70.54,
+  "mean_agreement_ratio": 0.905,
+  "char_len_min_median_max": [
+    5,
+    81.0,
+    754
+  ],
+  "word_count_min_median_max": [
+    1,
+    13.0,
+    52
+  ],
+  "raw_total_tokens": 359258,
+  "raw_vocab_size": 35843,
+  "stopword_percentage": 36.77,
+  "clean_vocab_size": 19848,
+  "noise_stats": {
+    "contains_url": 2986,
+    "contains_mention": 14189,
+    "contains_rt": 7139,
+    "contains_hashtag": 7634,
+    "contains_html_entity": 6633
+  }
+}
