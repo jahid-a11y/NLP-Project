@@ -1,0 +1,3 @@
+Model,Tuning_Method,Before_Acc,After_Acc,Before_Macro_F1,After_Macro_F1,Delta_Macro_F1,Before_Hate_F1,After_Hate_F1,Before_AUC,After_AUC
+BiLSTM,Validation Grid Search (LR/Dropout/WeightPower),0.8953,0.8953,0.7529,0.7473,-0.0056,0.4444,0.4289,0.9463,0.9393
+TextCNN,Validation Grid Search (LR/Dropout/WeightPower),0.8988,0.8945,0.7579,0.7603,0.0024,0.4581,0.4706,0.9488,0.9457

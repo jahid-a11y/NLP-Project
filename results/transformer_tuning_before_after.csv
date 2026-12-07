@@ -1,0 +1,2 @@
+Model,Tuning_Method,Before_Acc,After_Acc,Before_Macro_F1,After_Macro_F1,Delta_Macro_F1,Before_Hate_F1,After_Hate_F1,Before_AUC,After_AUC
+DistilBERT,LR + Epoch + Weight-Power Grid Search,0.8937,0.9053,0.7666,0.7735,0.0069,0.4678,0.4894,0.9461,0.9509

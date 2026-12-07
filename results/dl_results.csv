@@ -1,0 +1,4 @@
+Model,Family,Stage,Accuracy,Macro_Precision,Macro_Recall,Macro_F1,Weighted_F1,Hate_F1_Class0,Offensive_F1_Class1,Neither_F1_Class2,ROC_AUC_OvR,Train_Time_s,Best_Params
+TextCNN,Deep Learning (CNN),Tuned,0.8945,0.7362,0.792,0.7603,0.8993,0.4706,0.9367,0.8735,0.9457,18.81,"{'num_filters': 256, 'dropout': 0.5, 'lr': 0.001, 'weight_power': 0.5}"
+BiGRU,Deep Learning (RNN),Baseline,0.8953,0.7343,0.7805,0.755,0.899,0.4524,0.9372,0.8755,0.9439,16.52,Default Baseline
+BiLSTM,Deep Learning (RNN),Tuned,0.8953,0.7285,0.7695,0.7473,0.8982,0.4289,0.938,0.8751,0.9393,69.22,"{'hidden_dim': 160, 'dropout': 0.4, 'lr': 0.001, 'weight_power': 0.55}"
