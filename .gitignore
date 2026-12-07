@@ -1,6 +1,20 @@
 # Course guidelines (keep locally only)
 CSE432_NLP_Project_Guidelines.pdf
 
+# Keep report PDFs, LaTeX artifacts, and presentation slides locally only
+report/
+slides/
+*.pdf
+*.pptx
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.out
+*.synctex.gz
+*.toc
+
 # Python & Jupyter
 __pycache__/
 *.py[cod]
