@@ -15,7 +15,7 @@ warnings.filterwarnings("ignore")
 # Page Configuration
 # ==============================================================================
 st.set_page_config(
-    page_title="CSE432 Hate Speech Classifier",
+    page_title="HateGuard AI — Hate Speech Classifier",
     page_icon="🛡️",
     layout="wide",
 )
@@ -156,7 +156,7 @@ master_df, champs_df, error_summary = load_results()
 # Sidebar
 # ==============================================================================
 with st.sidebar:
-    st.title("🛡️ CSE432 NLP App")
+    st.title("🛡️ HateGuard AI")
     st.caption("Hate Speech & Offensive Language Detection")
     model_choice = st.selectbox(
         "Select Inference Model",
@@ -287,7 +287,7 @@ with tab2:
 
 # --- TAB 3: MODEL BENCHMARK ---
 with tab3:
-    st.subheader("CSE432 Project Benchmark Summary (All 8 Algorithm Families)")
+    st.subheader("Benchmark Summary (All 8 Algorithm Families)")
     if master_df is not None:
         top_row = master_df.iloc[0]
         k1, k2, k3, k4 = st.columns(4)
@@ -300,7 +300,7 @@ with tab3:
             st.markdown("#### Family Champions (Macro-F1 Comparison)")
             st.bar_chart(champs_df.set_index("Model")[["Macro_F1", "Hate_F1_Class0", "Accuracy"]], stack=False, height=300)
 
-        st.markdown("#### Full Model Leaderboard (`results/master_model_comparison.csv`)")
+        st.markdown("#### Full Model Leaderboard")
         st.dataframe(master_df, width="stretch", height=380)
 
     if error_summary is not None:
